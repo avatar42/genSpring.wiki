@@ -12,15 +12,31 @@ docker exec -it sql1 "bash"
 /opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P GenSpring1
 ### Then type / run the SQL commands
 CREATE DATABASE genSpringMSSQLTest
+
 GO
+
 USE genSpringMSSQLTest
+
 GO
+
 CREATE LOGIN GS WITH PASSWORD = 'GenSpring1', DEFAULT_DATABASE =genSpringMSSQLTest;
+
 GO
+
 ALTER AUTHORIZATION ON DATABASE::genSpringMSSQLTest to GS
+
 GO
-### that last bit should be unneeded as user should have been link in the previous command
+### that last bit should be unneeded as user should have been link in the previous command.
+grant create table to GS
+
+GO
+
+grant alter, insert, select, update, delete on schema::dbo to GS
+
+GO
+
 exit
+
 exit
 
 You should not have a running server and at the prompt.
