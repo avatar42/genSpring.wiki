@@ -1,4 +1,11 @@
 For check-ins that might need a bit more detail than the simple check in message see below.
+# Version 0.4.0
+Phase 2 GenSpring: needs to deal with foreign keys in tables. #5
+
+Fix issue with user foreign key
+
+Add hiding of accounts and user object parent tables when not logged in as admin.
+
 # Version 0.3.0
 * A **major** refactor to make account table / object use the common table and code generators instead of static files and have the code generator use form beans instead of POJOs in the edit flows the way account had.
 * Separated account and login code more
