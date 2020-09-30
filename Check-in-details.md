@@ -1,4 +1,14 @@
 For check-ins that might need a bit more detail than the simple check in message see below.
+
+# Version 0.4.1
+Add Watchlist as regression test
+
+"sheet.tabs" can now be tab or table names
+
+Add option to stop endToEnd tests if there are issues creating the DB instead of failing much later.
+
+fix bug in getTestString() and getTestEmailString()
+
 # Version 0.4.0
 Phase 2 GenSpring: needs to deal with foreign keys in tables. #5
 
