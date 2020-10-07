@@ -1,20 +1,21 @@
-For check-ins that might need a bit more detail than the simple check in message see below.
+Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
+
+# Version 0.5.0
+Another major refactor
+* Moved to lombok annotations to drastically reduce code in beans and forms. (And the code to generate them.) **Note this means -toString is ignored and is always true now.** 
+* Converted all the "static" java files to Velocity templates. **Note this required moving the tree into the main resources tree.**
+* Also added methods and tests for conversion of templates to files and files to templates. The reverse template methods make it easier to import prototyping changes made to a gened app back into templates. 
 
 # Version 0.4.1
-Add Watchlist as regression test
-
-"sheet.tabs" can now be tab or table names
-
-Add option to stop endToEnd tests if there are issues creating the DB instead of failing much later.
-
-fix bug in getTestString() and getTestEmailString()
+* Added Watchlist as regression test
+* "sheet.tabs" can now be tab or table names
+* Added option to stop endToEnd tests if there are issues creating the DB instead of failing much later.
+* Fixed bug in getTestString() and getTestEmailString()
 
 # Version 0.4.0
-Phase 2 GenSpring: needs to deal with foreign keys in tables. #5
-
-Fix issue with user foreign key
-
-Add hiding of accounts and user object parent tables when not logged in as admin.
+* Phase 2 GenSpring: needs to deal with foreign keys in tables. #5
+* Fixed issue with user foreign key
+* Added hiding of accounts and user object parent tables when not logged in as admin.
 
 # Version 0.3.0
 * A **major** refactor to make account table / object use the common table and code generators instead of static files and have the code generator use form beans instead of POJOs in the edit flows the way account had.
@@ -28,7 +29,7 @@ Add hiding of accounts and user object parent tables when not logged in as admin
 * Switch to use DatabaseMetaData instead of ResultSetMetaData for getting column details form the DB
 * Changed some variable names to be more readable and remove some unneeded conversions
 
-Note maven install runs regression tests that that generate up to 4 sample web apps using different sets of options. 2 Against SQLite and 1 each against MySQL and SQL server DBs if they exist. Set enabled=false in their properties files (in /genSpring/src/test/resources) to skip. As part of testing, regression tests are run on all sample apps generated.
+**Note maven install runs regression tests that that generate up to 4 sample web apps using different sets of options. 2 Against SQLite and 1 each against MySQL and SQL server DBs if they exist. Set enabled=false in their properties files (in /genSpring/src/test/resources) to skip. As part of testing, regression tests are run on all sample apps generated.**
 
 ### closes issues:
 * GenSpring: Need user edit process #4
