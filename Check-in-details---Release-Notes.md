@@ -1,5 +1,14 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.5.1
+### closed issues 
+* Change default app version from 1.0 to GenSpring.genSpringVersion #30
+* merge property keys #31 - New common class of CommonMethods added
+* Add check pom version matches genSpringVersion #32 - though opened Pull genSpringVersion from pom.xml #34
+* Add app description to pom and landing page. #33 - app.description in properties, defaults to ""
+### updated issues
+* Use Velocity templates where can. #28 - Fixed up some unconverted bit in the templates checked in with Version 0.5.0
+
 # Version 0.5.0
 Another major refactor
 * Moved to lombok annotations to drastically reduce code in beans and forms. (And the code to generate them.) **Note this means -toString is ignored and is always true now.** 
