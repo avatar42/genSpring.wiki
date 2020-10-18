@@ -1,5 +1,21 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.5.3
+
+* Fixed some issues with src/main/resources/base/README.md.vm
+* Change Java2VMTest so vm to Java test run without need of gened apps and Java to vm tests auto skip if gened apps files not available to test against and added tests.
+* Fixed BaseConstraintValidator.isNew() to not log a warning on objects the null ids.
+* Add idparse to Velocity template vars for use like this ${idCls} id = ${idCls}.${idparse}(String);
+* Added method String getPathAsString(final String path, final String... more) to Utils.java.vm
+* Added method Path createFile(String baseDir, String relPath, boolean deleteFirst) to Utils.java.vm
+* Added method void deletePath(Path path) throws IOException to Utils.java.vm
+
+# Version 0.5.2
+### closed issues 
+* Add auto doc feature #27 - most pages have linked screen shots. Added app description and auto gen of files list page. Will add new pages going forward.
+* Use Velocity templates where can. #28 - calling done though will probably add more templates later as features are added.
+* Pull genSpringVersion from pom.xml #34 -  the default version for a generated app is set from the GenSpring pom version. "-SNAPSHOT" is removed if there. For example "<version>0.5.2-SNAPSHOT</version>" yields 0.5.2
+
 # Version 0.5.1
 ### closed issues 
 * Change default app version from 1.0 to GenSpring.genSpringVersion #30
@@ -7,7 +23,7 @@ Originally for check-ins that might need a bit more detail than the simple check
 * Add check pom version matches genSpringVersion #32 - though opened Pull genSpringVersion from pom.xml #34
 * Add app description to pom and landing page. #33 - app.description in properties, defaults to ""
 ### updated issues
-* Use Velocity templates where can. #28 - Fixed up some unconverted bit in the templates checked in with Version 0.5.0
+* Use Velocity templates where can. #28 - Fixed up some unconverted bits in the templates checked in with Version 0.5.0
 
 # Version 0.5.0
 Another major refactor
