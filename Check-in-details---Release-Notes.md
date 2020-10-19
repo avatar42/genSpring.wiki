@@ -1,5 +1,9 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.5.4
+* Upgrade Spring Boot from 2.1.3 to 2.3.4
+* Upgrade Junit form 4.12 to 4.13.1
+
 # Version 0.5.3
 
 * Fixed some issues with src/main/resources/base/README.md.vm
