@@ -1,5 +1,13 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.5.5
+* closes Issue with SQLite dates #36
+
+See https://stackoverflow.com/questions/17227110/how-do-datetime-values-work-in-sqlite
+While adding search I found dates being stored as Integers (the way Sheets2DB was doing it in version 0.5.4 and before) was not always working correctly. For example 2020-01-02 00:00:00.0 night be returned as 2020.
+
+Switching to the technically not supported DATETIME works with the exception that empty strings cause a parsing exception. So Sheets2DB will also convert empty strings to nulls. If using GenSpring on a SQLite DB storing dates some other way will require converting the DB manually.
+
 # Version 0.5.4
 * Upgrade Spring Boot from 2.1.3 to 2.3.4
 * Upgrade Junit form 4.12 to 4.13.1
