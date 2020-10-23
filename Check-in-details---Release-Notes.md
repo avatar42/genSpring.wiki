@@ -1,7 +1,11 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.5.56
+* Closed Add way to store custom files for and app. #37 - files in static/**[bundleName]** will copied to the folder indicated by the property **genSpring.outdir** before generating of app starts.
+* Added backend for GenSpring: add search option #22
+
 # Version 0.5.5
-* closes Issue with SQLite dates #36
+* Closed Issue with SQLite dates #36
 
 See https://stackoverflow.com/questions/17227110/how-do-datetime-values-work-in-sqlite
 While adding search I found dates being stored as Integers (the way Sheets2DB was doing it in version 0.5.4 and before) was not always working correctly. For example 2020-01-02 00:00:00.0 night be returned as 2020.
@@ -9,27 +13,27 @@ While adding search I found dates being stored as Integers (the way Sheets2DB wa
 Switching to the technically not supported DATETIME works with the exception that empty strings cause a parsing exception. So Sheets2DB will also convert empty strings to nulls. If using GenSpring on a SQLite DB storing dates some other way will require converting the DB manually.
 
 # Version 0.5.4
-* Upgrade Spring Boot from 2.1.3 to 2.3.4
-* Upgrade Junit form 4.12 to 4.13.1
+* Upgraded Spring Boot from 2.1.3 to 2.3.4
+* Upgraded Junit form 4.12 to 4.13.1
 
 # Version 0.5.3
 
 * Fixed some issues with src/main/resources/base/README.md.vm
-* Change Java2VMTest so vm to Java test run without need of gened apps and Java to vm tests auto skip if gened apps files not available to test against and added tests.
+* Changed Java2VMTest so vm to Java test run without need of gened apps and Java to vm tests auto skip if gened apps files not available to test against and added tests.
 * Fixed BaseConstraintValidator.isNew() to not log a warning on objects the null ids.
-* Add idparse to Velocity template vars for use like this ${idCls} id = ${idCls}.${idparse}(String);
+* Added idparse to Velocity template vars for use like this ${idCls} id = ${idCls}.${idparse}(String);
 * Added method String getPathAsString(final String path, final String... more) to Utils.java.vm
 * Added method Path createFile(String baseDir, String relPath, boolean deleteFirst) to Utils.java.vm
 * Added method void deletePath(Path path) throws IOException to Utils.java.vm
 
 # Version 0.5.2
-### closed issues 
+### Closed issues 
 * Add auto doc feature #27 - most pages have linked screen shots. Added app description and auto gen of files list page. Will add new pages going forward.
 * Use Velocity templates where can. #28 - calling done though will probably add more templates later as features are added.
 * Pull genSpringVersion from pom.xml #34 -  the default version for a generated app is set from the GenSpring pom version. "-SNAPSHOT" is removed if there. For example "<version>0.5.2-SNAPSHOT</version>" yields 0.5.2
 
 # Version 0.5.1
-### closed issues 
+### Closed issues 
 * Change default app version from 1.0 to GenSpring.genSpringVersion #30
 * merge property keys #31 - New common class of CommonMethods added
 * Add check pom version matches genSpringVersion #32 - though opened Pull genSpringVersion from pom.xml #34
