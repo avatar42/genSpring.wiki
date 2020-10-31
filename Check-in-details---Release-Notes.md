@@ -1,6 +1,10 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
-# Version 0.5.56
+# Version 0.6.0
+* Add more search and pagination functions.
+* Move MockBase mostly to a template.
+
+# Version 0.5.6
 * Closed Add way to store custom files for and app. #37 - files in static/**[bundleName]** will copied to the folder indicated by the property **genSpring.outdir** before generating of app starts.
 * Added backend for GenSpring: add search option #22
 
