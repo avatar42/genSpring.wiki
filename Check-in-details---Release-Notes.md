@@ -1,5 +1,22 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.6.1
+Closed
+* Sheets2DB dump SQL to recreate DB to Scripts folder #44
+* Add more tests for Sheets2DB handling of data types #43
+* Upgrade to bootstrap version 4 #39
+* Improve error display #45
+
+More done / Mostly in
+* Add date picker to edit and search pages #38
+* GenSpring: add search option #22
+* Add better validation of imported data #42
+
+Also
+* Added genSpring.tomcatPort property to override default cargo port
+* Cleaned up some class comment headers
+* added app version to footer
+
 # Version 0.6.0
 * Add more search and pagination functions.
 * Move MockBase mostly to a template.
