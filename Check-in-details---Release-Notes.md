@@ -2,15 +2,15 @@ Originally for check-ins that might need a bit more detail than the simple check
 
 # Version 0.6.2
 Closed
-Switch GenSpring to see configured column name as userId field #46
-Fail fast if unable to make connection to DB #47
+* Switch GenSpring to see configured column name as userId field #46
+* Fail fast if unable to make connection to DB #47
 
 More done / Mostly in
-Added more comments to README.md
-Made property keys more consistent changing most uses of tab names to table names so tabs with spaces in names to not break things.
-Added toString() to SearchSpecification for debugging
-Added more comments and debug code.
-Add better validation of imported data #42
+* Added more comments to README.md
+* Made property keys more consistent changing most uses of tab names to table names so tabs with spaces in names to not break things.
+* Added toString() to SearchSpecification for debugging
+* Added more comments and debug code.
+* Add better validation of imported data #42
 
 # Version 0.6.1
 Closed
