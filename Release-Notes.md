@@ -1,5 +1,10 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.6.3
+Closed
+* Move to linux dev env #49
+* Add check for missing label properties in regression tests. #48
+
 # Version 0.6.2
 Closed
 * Switch GenSpring to see configured column name as userId field #46
