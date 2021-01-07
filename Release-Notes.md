@@ -1,5 +1,11 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.6.4
+Closed
+* Ignore check for number of rows or columns found if not defined. #52
+* Add display name to Account table #51
+* Maintain tab order in DB #50
+
 # Version 0.6.3
 Closed
 * Move to linux dev env #49
