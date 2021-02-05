@@ -1,10 +1,17 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
 # Version 0.7.0
-A checkpoint check in. All tests pass, of course, but still needs some final tweaking before I'll close the related issues.
-* Changed the list page to use [jQuery Datatables](https://datatables.net/reference/index) with a simple all text fields ORed search.
-* Previous search page is now the advanced search page supporting ANDing or ORing all filled in fields.
-* fixed some formatting issues with language files.
+A checkpoint check in. All tests pass, of course, but still needs some final tweaking before I'll close the related issues. There is a fair bit of commented out code to indicate where things changed and how that will be removed in the next check in.
+* Changed the list page to use [jQuery Datatables](https://datatables.net/reference/index) with a simple all text fields ORed search
+* Previous search page is now the advanced search page supporting ANDing or ORing all filled in fields
+* Added reset button to search page
+* Changed text search to no longer add % before and after passed text so you can now do an equals string search
+* Enhanced search backend to sub object fields
+* Fixed some formatting issues with language files (though some of these seem to reappeared after check in)
+* Changed some column names to avoid possible keyword conflicts with currently unsupported DBs I may want to add later
+* Made tables fill more of the screen on larger screens
+* Fixed some HTML formatting to make changes easier to see after a page format
+* Moved screenshots of failed web tests to target folder to simplify clean up
 
 # Version 0.6.4
 Closed
