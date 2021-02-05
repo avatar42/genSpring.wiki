@@ -1,5 +1,11 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.7.0
+A checkpoint check in. All tests pass, of course, but still needs some final tweaking before I'll close the related issues.
+* Changed the list page to use [jQuery Datatables](https://datatables.net/reference/index) with a simple all text fields ORed search.
+* Previous search page is now the advanced search page supporting ANDing or ORing all filled in fields.
+* fixed some formatting issues with language files.
+
 # Version 0.6.4
 Closed
 * Ignore check for number of rows or columns found if not defined. #52
@@ -51,7 +57,7 @@ Also
 # Version 0.5.5
 * Closed Issue with SQLite dates #36
 
-See https://stackoverflow.com/questions/17227110/how-do-datetime-values-work-in-sqlite
+See [Stackoverflow:How do DATETIME values work in SQLite?](https://stackoverflow.com/questions/17227110/how-do-datetime-values-work-in-sqlite)
 While adding search I found dates being stored as Integers (the way Sheets2DB was doing it in version 0.5.4 and before) was not always working correctly. For example 2020-01-02 00:00:00.0 night be returned as 2020.
 
 Switching to the technically not supported DATETIME works with the exception that empty strings cause a parsing exception. So Sheets2DB will also convert empty strings to nulls. If using GenSpring on a SQLite DB storing dates some other way will require converting the DB manually.
