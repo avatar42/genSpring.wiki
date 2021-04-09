@@ -1,5 +1,14 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.7.1
+
+Closed / added:
+* GenSpring: add search option #22
+* Fix pagination issue #53
+* Change current search to advanced search and make list page use jquery datatables #55
+* Sort issue with DB connection failing because of DamnSillyTime creating multiple defs for a time zone #67
+* Added Spanish lang file.
+
 # Version 0.7.0
 A checkpoint check in. All tests pass, of course, but still needs some final tweaking before I'll close the related issues. There is a fair bit of commented out code to indicate where things changed and how that will be removed in the next check in.
 * Changed the list page to use [jQuery Datatables](https://datatables.net/reference/index) with a simple all text fields ORed search
