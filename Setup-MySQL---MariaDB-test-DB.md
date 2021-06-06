@@ -1,5 +1,6 @@
 # Install the DB for your environment. 
 [For instance on CentOS.](https://linuxize.com/series/install-lamp-stack-on-centos-7/)
+
 [Create a Docker instance.](https://hub.docker.com/r/cytopia/mariadb-5.5)
 
 # Install phpMyAdmin 
