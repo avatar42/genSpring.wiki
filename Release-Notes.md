@@ -1,5 +1,18 @@
 Originally for check-ins that might need a bit more detail than the simple check in message but becoming more of a Release Note page.
 
+# Version 0.7.2
+
+Closed / added:
+* Sort issue between MySQL versions #69
+* Fix issue with non String header #70
+* Fix sign up issue #71
+* Change tests #72
+* Add support for boolean fields #73
+* Make Selenium tests headless #74
+* Fix issue with message file encoding #75
+
+[Changed Files](https://github.com/avatar42/genSpring/blob/master/changes.lst)
+
 # Version 0.7.1
 
 Closed / added:
