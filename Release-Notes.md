@@ -10,6 +10,7 @@ Closed / added:
 * Add support for boolean fields #73
 * Make Selenium tests headless #74
 * Fix issue with message file encoding #75
+* Bump mybatis from 3.4.5 to 3.5.6
 
 [Changed Files](https://github.com/avatar42/genSpring/blob/master/changes.lst)
 
