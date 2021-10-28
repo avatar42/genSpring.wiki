@@ -6,4 +6,4 @@ Welcome to the genSpring wiki!
 
 [Release Notes](https://github.com/avatar42/genSpring/wiki/Release-Notes)
 
-Note projects need [lombok](https://projectlombok.org/setup/eclipse) to compile form the IDE.
+Note projects need [lombok](https://projectlombok.org/setup/eclipse) to compile from the IDE.
